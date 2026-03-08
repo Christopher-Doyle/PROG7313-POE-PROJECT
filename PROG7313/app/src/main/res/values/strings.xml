@@ -1,0 +1,82 @@
+<resources>
+    <string name="app_name">Expense Tracker</string>
+    <string name="app_title">Expense Tracker</string>
+
+    <!-- Login -->
+    <string name="hint_username">Username</string>
+    <string name="hint_password">Password</string>
+    <string name="btn_login_register">Login / Register</string>
+    <string name="btn_logout">Logout</string>
+
+    <!-- Navigation (Bottom Buttons) -->
+    <string name="nav_home">Home</string>
+    <string name="nav_add">Add</string>
+    <string name="nav_list">List</string>
+    <string name="nav_budget">Budget</string>
+
+    <!-- Headers (Top Toolbar) -->
+    <string name="header_dashboard">Dashboard</string>
+    <string name="header_add">Add Expense</string>
+    <string name="header_history">History</string>
+    <string name="header_budget">Budget Goals</string>
+
+    <!-- Add Expense -->
+    <string name="hint_desc">Description</string>
+    <string name="hint_amount">Amount</string>
+    <string name="label_category">Category</string>
+    <string name="btn_pick_date">Pick Date</string>
+    <string name="text_no_date">No Date Selected</string>
+    <string name="btn_attach_photo">Attach Photo</string>
+    <string name="btn_save_expense">Save Expense</string>
+    <string name="desc_receipt_preview">Receipt Preview</string>
+
+    <!-- History -->
+    <string name="btn_filter">Filter Period</string>
+    <string name="btn_last_30">Last 30 Days</string>
+    <string name="btn_show_all">Show All</string>
+    <string name="btn_close">Close</string>
+
+    <!-- Budget & Income -->
+    <string name="title_create_category">Create Category</string>
+    <string name="hint_cat_name">Category Name</string>
+    <string name="hint_cat_limit">Monthly Limit</string>
+    <string name="btn_add_category">Add Category</string>
+    <string name="title_total_budget">Budget &amp; Income</string>
+    <string name="hint_total_goal">Total Budget Goal</string>
+    <string name="hint_income">Monthly Income</string>
+    <string name="btn_update_goal">Update Settings</string>
+
+    <!-- Toasts -->
+    <string name="toast_wrong_pass">Wrong password</string>
+    <string name="toast_registered">User Registered</string>
+    <string name="toast_saved">Saved!</string>
+    <string name="toast_enter_details">Enter amount and category</string>
+    <string name="toast_load_error">Could not load image</string>
+    <string name="toast_no_receipt">No receipt attached</string>
+    <string name="toast_cat_added">Category Added</string>
+    <string name="toast_goal_updated">Settings Updated</string>
+
+    <!-- Dashboard -->
+    <string name="badge_trophy">🏆</string>
+    <string name="badge_sleep">💤</string>
+    <string name="badge_warn">⚠️</string>
+    <string name="label_your_status">Your Status</string>
+    <string name="status_default">Budget Master</string>
+    <string name="status_gold">On Track! Gold Saver</string>
+    <string name="status_no_data">No expenses logged</string>
+    <string name="status_over">Over Budget!</string>
+
+    <string name="label_financial_health">Financial Health</string>
+    <string name="label_monthly_budget">Monthly Budget Goal</string>
+    <string name="label_category_spending">Category Spending</string>
+    <string name="label_spending_trends">Spending Trends</string>
+    <string name="stats_placeholder">$0 / $0</string>
+    <string name="text_no_graph_data">No Data to Graph</string>
+
+    <!-- Formats -->
+    <string name="fmt_budget_stats">Spent: $%1$.2f / Goal: $%2$.2f</string>
+    <string name="fmt_leftover">Income: $%1$.2f | Leftover: $%2$.2f</string>
+    <string name="fmt_cat_progress">%1$s: $%2$.2f / $%3$.2f</string>
+    <string name="fmt_list_item_title">%1$s - $%2$.2f</string>
+    <string name="fmt_list_item_desc">%1$s | %2$s %3$s</string>
+</resources>
